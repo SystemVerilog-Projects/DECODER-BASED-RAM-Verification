@@ -1,0 +1,436 @@
+# Reading C:/questasim64_10.7c/tcl/vsim/pref.tcl
+# //  Questa Sim-64
+# //  Version 10.7c win64 Aug 18 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+project open {C:/Users/shamm/OneDrive/Desktop/btech/100days series/questasim/semiarc/semiarc100}
+# Loading project semiarc100
+# Compile of deocer_RAM.sv was successful.
+vsim -gui work.top
+# vsim -gui work.top 
+# Start time: 22:42:53 on Dec 29,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.deocer_RAM_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.ram_if(fast)
+run
+# applying reset
+# reset completed
+# [GEN-WR] t=35 op=WRITE addr=7 wr_data=150 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=78 wr_data=34 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=3 wr_data=169 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=53 wr_data=249 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=35 wr_data=42 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=69 wr_data=113 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=118 wr_data=125 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=38 wr_data=42 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=82 wr_data=244 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=47 wr_data=96 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=72 wr_data=18 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=65 wr_data=27 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=107 wr_data=81 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=107 wr_data=140 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=9 wr_data=14 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=64 wr_data=193 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=75 wr_data=28 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=106 wr_data=184 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=105 wr_data=106 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=95 wr_data=164 rd_data=x valid=x
+# WR_MON started
+# REFERENCE MODEL WRITE STARTED
+# RM READ TASK STARTED
+# scoreboard started
+# [WR_MON] t=55 op=WRITE addr=7 wr_data=150 rd_data=x valid=x
+# [RM] WRITE ADDRESS=7 DATA=150 BLOCK=0
+# [WR_MON] t=75 op=WRITE addr=78 wr_data=34 rd_data=x valid=x
+# [RM] WRITE ADDRESS=78 DATA=34 BLOCK=2
+# [WR_MON] t=95 op=WRITE addr=3 wr_data=169 rd_data=x valid=x
+# [RM] WRITE ADDRESS=3 DATA=169 BLOCK=0
+# [WR_MON] t=115 op=WRITE addr=53 wr_data=249 rd_data=x valid=x
+# [RM] WRITE ADDRESS=53 DATA=249 BLOCK=1
+# [WR_MON] t=135 op=WRITE addr=35 wr_data=42 rd_data=x valid=x
+# [RM] WRITE ADDRESS=35 DATA=42 BLOCK=1
+# [WR_MON] t=155 op=WRITE addr=69 wr_data=113 rd_data=x valid=x
+# [RM] WRITE ADDRESS=69 DATA=113 BLOCK=2
+# [WR_MON] t=175 op=WRITE addr=118 wr_data=125 rd_data=x valid=x
+# [RM] WRITE ADDRESS=118 DATA=125 BLOCK=3
+# [WR_MON] t=195 op=WRITE addr=38 wr_data=42 rd_data=x valid=x
+# [RM] WRITE ADDRESS=38 DATA=42 BLOCK=1
+# [WR_MON] t=215 op=WRITE addr=82 wr_data=244 rd_data=x valid=x
+# [RM] WRITE ADDRESS=82 DATA=244 BLOCK=2
+# [WR_MON] t=235 op=WRITE addr=47 wr_data=96 rd_data=x valid=x
+# [RM] WRITE ADDRESS=47 DATA=96 BLOCK=1
+# [WR_MON] t=255 op=WRITE addr=72 wr_data=18 rd_data=x valid=x
+# [RM] WRITE ADDRESS=72 DATA=18 BLOCK=2
+# [WR_MON] t=275 op=WRITE addr=65 wr_data=27 rd_data=x valid=x
+# [RM] WRITE ADDRESS=65 DATA=27 BLOCK=2
+# [WR_MON] t=295 op=WRITE addr=107 wr_data=81 rd_data=x valid=x
+# [RM] WRITE ADDRESS=107 DATA=81 BLOCK=3
+# [WR_MON] t=315 op=WRITE addr=107 wr_data=140 rd_data=x valid=x
+# [RM] WRITE ADDRESS=107 DATA=140 BLOCK=3
+# [WR_MON] t=335 op=WRITE addr=9 wr_data=14 rd_data=x valid=x
+# [RM] WRITE ADDRESS=9 DATA=14 BLOCK=0
+# [WR_MON] t=355 op=WRITE addr=64 wr_data=193 rd_data=x valid=x
+# [RM] WRITE ADDRESS=64 DATA=193 BLOCK=2
+# [WR_MON] t=375 op=WRITE addr=75 wr_data=28 rd_data=x valid=x
+# [RM] WRITE ADDRESS=75 DATA=28 BLOCK=2
+# [WR_MON] t=395 op=WRITE addr=106 wr_data=184 rd_data=x valid=x
+# [RM] WRITE ADDRESS=106 DATA=184 BLOCK=3
+# [WR_MON] t=415 op=WRITE addr=105 wr_data=106 rd_data=x valid=x
+# [RM] WRITE ADDRESS=105 DATA=106 BLOCK=3
+# [WR_MON] t=435 op=WRITE addr=95 wr_data=164 rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=7 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=78 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=3 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=53 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=35 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=69 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=118 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=38 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=82 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=47 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=72 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=107 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=107 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=9 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=64 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=75 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=106 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=105 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=95 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=24 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=64 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=12 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=8 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=53 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=15 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=45 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=87 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=24 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=2 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=83 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=15 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=94 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=43 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=122 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=1 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=1 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=120 wr_data=x rd_data=x valid=x
+# [RM] WRITE ADDRESS=95 DATA=164 BLOCK=2
+# [RD_MON] t=465 op= READ addr=7 wr_data=x rd_data=150 valid=1
+# [SB] PASS addr=7 data=150
+# [RD_MON] t=485 op= READ addr=78 wr_data=x rd_data=34 valid=1
+# [SB] PASS addr=78 data=34
+# [RD_MON] t=505 op= READ addr=3 wr_data=x rd_data=169 valid=1
+# [SB] PASS addr=3 data=169
+# [RD_MON] t=525 op= READ addr=53 wr_data=x rd_data=249 valid=1
+# [SB] PASS addr=53 data=249
+# [RD_MON] t=545 op= READ addr=35 wr_data=x rd_data=42 valid=1
+# [SB] PASS addr=35 data=42
+# [RD_MON] t=565 op= READ addr=69 wr_data=x rd_data=113 valid=1
+# [SB] PASS addr=69 data=113
+# [RD_MON] t=585 op= READ addr=118 wr_data=x rd_data=125 valid=1
+# [SB] PASS addr=118 data=125
+# [RD_MON] t=605 op= READ addr=38 wr_data=x rd_data=42 valid=1
+# [SB] PASS addr=38 data=42
+# [RD_MON] t=625 op= READ addr=82 wr_data=x rd_data=244 valid=1
+# [SB] PASS addr=82 data=244
+# [RD_MON] t=645 op= READ addr=47 wr_data=x rd_data=96 valid=1
+# [SB] PASS addr=47 data=96
+# [RD_MON] t=665 op= READ addr=72 wr_data=x rd_data=18 valid=1
+# [SB] PASS addr=72 data=18
+# [RD_MON] t=685 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=705 op= READ addr=107 wr_data=x rd_data=140 valid=1
+# [SB] PASS addr=107 data=140
+# [RD_MON] t=725 op= READ addr=107 wr_data=x rd_data=140 valid=1
+# [SB] PASS addr=107 data=140
+# [RD_MON] t=745 op= READ addr=9 wr_data=x rd_data=14 valid=1
+# [SB] PASS addr=9 data=14
+# [RD_MON] t=765 op= READ addr=64 wr_data=x rd_data=193 valid=1
+# [SB] PASS addr=64 data=193
+# [RD_MON] t=785 op= READ addr=75 wr_data=x rd_data=28 valid=1
+# [SB] PASS addr=75 data=28
+# [RD_MON] t=805 op= READ addr=106 wr_data=x rd_data=184 valid=1
+# [SB] PASS addr=106 data=184
+# [RD_MON] t=825 op= READ addr=105 wr_data=x rd_data=106 valid=1
+# [SB] PASS addr=105 data=106
+# [RD_MON] t=845 op= READ addr=95 wr_data=x rd_data=164 valid=1
+# [SB] PASS addr=95 data=164
+# [RD_MON] t=865 op= READ addr=24 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=24 data=0
+# [RD_MON] t=885 op= READ addr=64 wr_data=x rd_data=193 valid=1
+# [SB] PASS addr=64 data=193
+# [RD_MON] t=905 op= READ addr=12 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=12 data=0
+# [RD_MON] t=925 op= READ addr=8 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=8 data=0
+# [RD_MON] t=945 op= READ addr=53 wr_data=x rd_data=249 valid=1
+# [SB] PASS addr=53 data=249
+# [RD_MON] t=965 op= READ addr=15 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=15 data=0
+# [RD_MON] t=985 op= READ addr=45 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=45 data=0
+# [RD_MON] t=1005 op= READ addr=87 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=87 data=0
+# [RD_MON] t=1025 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=1045 op= READ addr=24 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=24 data=0
+# [RD_MON] t=1065 op= READ addr=2 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=2 data=0
+# [RD_MON] t=1085 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=1105 op= READ addr=83 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=83 data=0
+# [RD_MON] t=1125 op= READ addr=15 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=15 data=0
+# [RD_MON] t=1145 op= READ addr=94 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=94 data=0
+# [RD_MON] t=1165 op= READ addr=43 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=43 data=0
+# [RD_MON] t=1185 op= READ addr=122 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=122 data=0
+# [RD_MON] t=1205 op= READ addr=1 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=1 data=0
+# [RD_MON] t=1225 op= READ addr=1 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=1 data=0
+# [RD_MON] t=1245 op= READ addr=120 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=120 data=0
+# ------------ FINAL REPORT ------------
+# writes=20 reads=40 pass=40 fail=0
+# TEST PASSED
+# ** Note: $finish    : C:/Users/shamm/OneDrive/Desktop/btech/100days series/questasim/semiarc/deocer_RAM.sv(529)
+#    Time: 1265 ns  Iteration: 2  Instance: /top
+# 1
+# Break at C:/Users/shamm/OneDrive/Desktop/btech/100days series/questasim/semiarc/deocer_RAM.sv line 529
+add wave -r sim:/top/dut/*
+# (vish-4014) No objects found matching '/top/dut/*'.
+ls sim:/top
+ls sim:/top
+show sim:/top/*
+# ** Error (suppressible): (vish-4008) Object 'sim:/top/*' not found.
+# 
+view structure
+# .main_pane.structure.interior.cs.body.struct
+add wave -position insertpoint  \
+sim:/top/intf/rst_n \
+sim:/top/intf/we \
+sim:/top/intf/re \
+sim:/top/intf/addr \
+sim:/top/intf/wr_data \
+sim:/top/intf/valid \
+sim:/top/intf/rd_data
+restart -f
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.deocer_RAM_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.ram_if(fast)
+run -all
+# applying reset
+# reset completed
+# [GEN-WR] t=35 op=WRITE addr=7 wr_data=150 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=78 wr_data=34 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=3 wr_data=169 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=53 wr_data=249 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=35 wr_data=42 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=69 wr_data=113 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=118 wr_data=125 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=38 wr_data=42 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=82 wr_data=244 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=47 wr_data=96 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=72 wr_data=18 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=65 wr_data=27 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=107 wr_data=81 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=107 wr_data=140 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=9 wr_data=14 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=64 wr_data=193 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=75 wr_data=28 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=106 wr_data=184 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=105 wr_data=106 rd_data=x valid=x
+# [GEN-WR] t=35 op=WRITE addr=95 wr_data=164 rd_data=x valid=x
+# WR_MON started
+# REFERENCE MODEL WRITE STARTED
+# RM READ TASK STARTED
+# scoreboard started
+# [WR_MON] t=55 op=WRITE addr=7 wr_data=150 rd_data=x valid=x
+# [RM] WRITE ADDRESS=7 DATA=150 BLOCK=0
+# [WR_MON] t=75 op=WRITE addr=78 wr_data=34 rd_data=x valid=x
+# [RM] WRITE ADDRESS=78 DATA=34 BLOCK=2
+# [WR_MON] t=95 op=WRITE addr=3 wr_data=169 rd_data=x valid=x
+# [RM] WRITE ADDRESS=3 DATA=169 BLOCK=0
+# [WR_MON] t=115 op=WRITE addr=53 wr_data=249 rd_data=x valid=x
+# [RM] WRITE ADDRESS=53 DATA=249 BLOCK=1
+# [WR_MON] t=135 op=WRITE addr=35 wr_data=42 rd_data=x valid=x
+# [RM] WRITE ADDRESS=35 DATA=42 BLOCK=1
+# [WR_MON] t=155 op=WRITE addr=69 wr_data=113 rd_data=x valid=x
+# [RM] WRITE ADDRESS=69 DATA=113 BLOCK=2
+# [WR_MON] t=175 op=WRITE addr=118 wr_data=125 rd_data=x valid=x
+# [RM] WRITE ADDRESS=118 DATA=125 BLOCK=3
+# [WR_MON] t=195 op=WRITE addr=38 wr_data=42 rd_data=x valid=x
+# [RM] WRITE ADDRESS=38 DATA=42 BLOCK=1
+# [WR_MON] t=215 op=WRITE addr=82 wr_data=244 rd_data=x valid=x
+# [RM] WRITE ADDRESS=82 DATA=244 BLOCK=2
+# [WR_MON] t=235 op=WRITE addr=47 wr_data=96 rd_data=x valid=x
+# [RM] WRITE ADDRESS=47 DATA=96 BLOCK=1
+# [WR_MON] t=255 op=WRITE addr=72 wr_data=18 rd_data=x valid=x
+# [RM] WRITE ADDRESS=72 DATA=18 BLOCK=2
+# [WR_MON] t=275 op=WRITE addr=65 wr_data=27 rd_data=x valid=x
+# [RM] WRITE ADDRESS=65 DATA=27 BLOCK=2
+# [WR_MON] t=295 op=WRITE addr=107 wr_data=81 rd_data=x valid=x
+# [RM] WRITE ADDRESS=107 DATA=81 BLOCK=3
+# [WR_MON] t=315 op=WRITE addr=107 wr_data=140 rd_data=x valid=x
+# [RM] WRITE ADDRESS=107 DATA=140 BLOCK=3
+# [WR_MON] t=335 op=WRITE addr=9 wr_data=14 rd_data=x valid=x
+# [RM] WRITE ADDRESS=9 DATA=14 BLOCK=0
+# [WR_MON] t=355 op=WRITE addr=64 wr_data=193 rd_data=x valid=x
+# [RM] WRITE ADDRESS=64 DATA=193 BLOCK=2
+# [WR_MON] t=375 op=WRITE addr=75 wr_data=28 rd_data=x valid=x
+# [RM] WRITE ADDRESS=75 DATA=28 BLOCK=2
+# [WR_MON] t=395 op=WRITE addr=106 wr_data=184 rd_data=x valid=x
+# [RM] WRITE ADDRESS=106 DATA=184 BLOCK=3
+# [WR_MON] t=415 op=WRITE addr=105 wr_data=106 rd_data=x valid=x
+# [RM] WRITE ADDRESS=105 DATA=106 BLOCK=3
+# [WR_MON] t=435 op=WRITE addr=95 wr_data=164 rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=7 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=78 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=3 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=53 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=35 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=69 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=118 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=38 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=82 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=47 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=72 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=107 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=107 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=9 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=64 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=75 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=106 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=105 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=95 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=24 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=64 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=12 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=8 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=53 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=15 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=45 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=87 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=24 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=2 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=65 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=83 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=15 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=94 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=43 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=122 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=1 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=1 wr_data=x rd_data=x valid=x
+# [GEN-RD] t=435 op= READ addr=120 wr_data=x rd_data=x valid=x
+# [RM] WRITE ADDRESS=95 DATA=164 BLOCK=2
+# [RD_MON] t=465 op= READ addr=7 wr_data=x rd_data=150 valid=1
+# [SB] PASS addr=7 data=150
+# [RD_MON] t=485 op= READ addr=78 wr_data=x rd_data=34 valid=1
+# [SB] PASS addr=78 data=34
+# [RD_MON] t=505 op= READ addr=3 wr_data=x rd_data=169 valid=1
+# [SB] PASS addr=3 data=169
+# [RD_MON] t=525 op= READ addr=53 wr_data=x rd_data=249 valid=1
+# [SB] PASS addr=53 data=249
+# [RD_MON] t=545 op= READ addr=35 wr_data=x rd_data=42 valid=1
+# [SB] PASS addr=35 data=42
+# [RD_MON] t=565 op= READ addr=69 wr_data=x rd_data=113 valid=1
+# [SB] PASS addr=69 data=113
+# [RD_MON] t=585 op= READ addr=118 wr_data=x rd_data=125 valid=1
+# [SB] PASS addr=118 data=125
+# [RD_MON] t=605 op= READ addr=38 wr_data=x rd_data=42 valid=1
+# [SB] PASS addr=38 data=42
+# [RD_MON] t=625 op= READ addr=82 wr_data=x rd_data=244 valid=1
+# [SB] PASS addr=82 data=244
+# [RD_MON] t=645 op= READ addr=47 wr_data=x rd_data=96 valid=1
+# [SB] PASS addr=47 data=96
+# [RD_MON] t=665 op= READ addr=72 wr_data=x rd_data=18 valid=1
+# [SB] PASS addr=72 data=18
+# [RD_MON] t=685 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=705 op= READ addr=107 wr_data=x rd_data=140 valid=1
+# [SB] PASS addr=107 data=140
+# [RD_MON] t=725 op= READ addr=107 wr_data=x rd_data=140 valid=1
+# [SB] PASS addr=107 data=140
+# [RD_MON] t=745 op= READ addr=9 wr_data=x rd_data=14 valid=1
+# [SB] PASS addr=9 data=14
+# [RD_MON] t=765 op= READ addr=64 wr_data=x rd_data=193 valid=1
+# [SB] PASS addr=64 data=193
+# [RD_MON] t=785 op= READ addr=75 wr_data=x rd_data=28 valid=1
+# [SB] PASS addr=75 data=28
+# [RD_MON] t=805 op= READ addr=106 wr_data=x rd_data=184 valid=1
+# [SB] PASS addr=106 data=184
+# [RD_MON] t=825 op= READ addr=105 wr_data=x rd_data=106 valid=1
+# [SB] PASS addr=105 data=106
+# [RD_MON] t=845 op= READ addr=95 wr_data=x rd_data=164 valid=1
+# [SB] PASS addr=95 data=164
+# [RD_MON] t=865 op= READ addr=24 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=24 data=0
+# [RD_MON] t=885 op= READ addr=64 wr_data=x rd_data=193 valid=1
+# [SB] PASS addr=64 data=193
+# [RD_MON] t=905 op= READ addr=12 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=12 data=0
+# [RD_MON] t=925 op= READ addr=8 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=8 data=0
+# [RD_MON] t=945 op= READ addr=53 wr_data=x rd_data=249 valid=1
+# [SB] PASS addr=53 data=249
+# [RD_MON] t=965 op= READ addr=15 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=15 data=0
+# [RD_MON] t=985 op= READ addr=45 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=45 data=0
+# [RD_MON] t=1005 op= READ addr=87 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=87 data=0
+# [RD_MON] t=1025 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=1045 op= READ addr=24 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=24 data=0
+# [RD_MON] t=1065 op= READ addr=2 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=2 data=0
+# [RD_MON] t=1085 op= READ addr=65 wr_data=x rd_data=27 valid=1
+# [SB] PASS addr=65 data=27
+# [RD_MON] t=1105 op= READ addr=83 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=83 data=0
+# [RD_MON] t=1125 op= READ addr=15 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=15 data=0
+# [RD_MON] t=1145 op= READ addr=94 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=94 data=0
+# [RD_MON] t=1165 op= READ addr=43 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=43 data=0
+# [RD_MON] t=1185 op= READ addr=122 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=122 data=0
+# [RD_MON] t=1205 op= READ addr=1 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=1 data=0
+# [RD_MON] t=1225 op= READ addr=1 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=1 data=0
+# [RD_MON] t=1245 op= READ addr=120 wr_data=x rd_data=0 valid=1
+# [SB] PASS addr=120 data=0
+# ------------ FINAL REPORT ------------
+# writes=20 reads=40 pass=40 fail=0
+# TEST PASSED
+# ** Note: $finish    : C:/Users/shamm/OneDrive/Desktop/btech/100days series/questasim/semiarc/deocer_RAM.sv(529)
+#    Time: 1265 ns  Iteration: 2  Instance: /top
+# 1
+# Break at C:/Users/shamm/OneDrive/Desktop/btech/100days series/questasim/semiarc/deocer_RAM.sv line 529
